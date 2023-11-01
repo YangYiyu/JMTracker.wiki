@@ -17,7 +17,7 @@ if(strstr(oss.str().c_str(),"PerformCallBefore")){
 // add
 ```
 
-## 2. Tracing JNI function calling
+# 2. Tracing JNI function calling
 
 Add the following code in the `InvokeWithArgArray` function in the file `art/runtime/reflection.cc`.
 
@@ -43,7 +43,7 @@ if(artMethod != nullptr) {
 
 ```
 
-## 3. Enable force interpret mode
+# 3. Enable force interpret mode
 
 Add the following code in the end of the file `art/runtime/interpreter/interpreter.cc`.
 
@@ -58,7 +58,7 @@ extern "C" void forceInterpret(){
 
 ```
 
-## 4. Specify interpreter
+# 4. Specify interpreter
 
 Modify the value of the variable `kInterpreterImplKind` in the file `art/runtime/interpreter/interpreter.cc`.
 
@@ -66,7 +66,7 @@ Modify the value of the variable `kInterpreterImplKind` in the file `art/runtime
 kInterpreterImplKind = kSwitchImplKind
 ```
 
-## 5. Tracing Smali instructions
+# 5. Tracing Smali instructions
 
 Add the following code in the file `art/runtime/interpreter/interpreter_switch_impl-inl.h`:
 
@@ -126,7 +126,7 @@ static inline void myTraceExecution(const ShadowFrame& shadow_frame, const Instr
 
 ```
 
-## 6. How to use
+# 6. How to use
 
 Based on the Frida environment, running the following hook script on a computer can print out the tracking record.
 

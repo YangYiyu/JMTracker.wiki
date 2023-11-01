@@ -2,7 +2,7 @@ After following the steps below to modify the AOSP source code, the compiled And
 
 These codes were not created by us. We obtained them indirectly from a blog on the internet. We would like to express our gratitude to the author of the code (although we are unable to determine who the original author is, but if you happen to come across this, we sincerely thank you).
 
-## 1. Tracing Java method calling
+# 1. Tracing Java method calling
 
 Add the following code at the beginning of the `PerformCall` function in the file `art/runtime/common_dex_operations.h`.
 

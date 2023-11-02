@@ -128,7 +128,7 @@ static inline void myTraceExecution(const ShadowFrame& shadow_frame, const Instr
 
 # 6. How to use
 
-Based on the Frida environment, running the following hook script on a computer can print out the tracking record.
+Based on the [Frida](https://frida.re/) environment, running the following hook script on a computer can print out the tracking record.
 
 ```js
 
